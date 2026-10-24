@@ -11,6 +11,8 @@ export interface AniimoCreature {
   elements: string[];
   roles: string[];
   habitats: string[];
+  /** Local full-body art path, or null when no art source exists. */
+  image: string | null;
 }
 
 export interface AniimoEdge {
@@ -39,7 +41,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
    "The Argent Strait.",
    "Echoback Landing",
    "Beast Fang Ridge"
-  ]
+  ],
+  "image": "/aniimo/emberpup.webp"
  },
  {
   "slug": "flameruff",
@@ -57,7 +60,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
    "The Argent Strait.",
    "Echoback Landing",
    "Beast Fang Ridge"
-  ]
+  ],
+  "image": "/aniimo/flameruff.webp"
  },
  {
   "slug": "scorchhowl",
@@ -72,7 +76,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Beast Fang Ridge"
-  ]
+  ],
+  "image": "/aniimo/scorchhowl.webp"
  },
  {
   "slug": "inferlupa",
@@ -86,7 +91,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "break"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/inferlupa.webp"
  },
  {
   "slug": "celestis",
@@ -104,7 +110,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
    "The Argent Strait.",
    "Echoback Landing",
    "Forest of Falling Stars"
-  ]
+  ],
+  "image": "/aniimo/celestis.webp"
  },
  {
   "slug": "stellarys",
@@ -119,7 +126,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Forest of Falling Stars"
-  ]
+  ],
+  "image": "/aniimo/stellarys.webp"
  },
  {
   "slug": "chirpi",
@@ -137,7 +145,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
    "The Argent Strait.",
    "Beast Fang Ridge",
    "Blitzwood"
-  ]
+  ],
+  "image": "/aniimo/chirpi.webp"
  },
  {
   "slug": "tromber",
@@ -152,7 +161,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "The Argent Strait."
-  ]
+  ],
+  "image": "/aniimo/tromber.webp"
  },
  {
   "slug": "cornet",
@@ -167,7 +177,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "The Argent Strait."
-  ]
+  ],
+  "image": "/aniimo/cornet.webp"
  },
  {
   "slug": "tubster",
@@ -182,7 +193,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "The Argent Strait."
-  ]
+  ],
+  "image": "/aniimo/tubster.webp"
  },
  {
   "slug": "iris",
@@ -197,7 +209,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Sea of Flowers"
-  ]
+  ],
+  "image": "/aniimo/iris.webp"
  },
  {
   "slug": "irisal",
@@ -212,7 +225,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Sea of Flowers"
-  ]
+  ],
+  "image": "/aniimo/irisal.webp"
  },
  {
   "slug": "skippy",
@@ -229,7 +243,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
    "Nimbus Fields",
    "Mistwoods",
    "Forest of Falling Stars"
-  ]
+  ],
+  "image": "/aniimo/skippy.webp"
  },
  {
   "slug": "pranky",
@@ -246,7 +261,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
    "Nimbus Fields",
    "Mistwoods",
    "Forest of Falling Stars"
-  ]
+  ],
+  "image": "/aniimo/pranky.webp"
  },
  {
   "slug": "glacy",
@@ -260,7 +276,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "heal"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/glacy.webp"
  },
  {
   "slug": "leafy",
@@ -276,7 +293,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Mistwoods"
-  ]
+  ],
+  "image": "/aniimo/leafy.webp"
  },
  {
   "slug": "nimbi",
@@ -292,7 +310,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "habitats": [
    "Nimbus Fields",
    "The Argent Strait."
-  ]
+  ],
+  "image": "/aniimo/nimbi.webp"
  },
  {
   "slug": "turbo",
@@ -307,7 +326,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Nimbus Fields"
-  ]
+  ],
+  "image": "/aniimo/turbo.webp"
  },
  {
   "slug": "dreaple",
@@ -320,7 +340,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "sup"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/dreaple.webp"
  },
  {
   "slug": "hummin",
@@ -339,7 +360,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
    "The Argent Strait.",
    "Forest of Falling Stars",
    "Blitzwood"
-  ]
+  ],
+  "image": "/aniimo/hummin.webp"
  },
  {
   "slug": "witchin",
@@ -355,7 +377,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Mistwoods"
-  ]
+  ],
+  "image": "/aniimo/witchin.webp"
  },
  {
   "slug": "tuckin",
@@ -368,7 +391,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "break"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/tuckin.webp"
  },
  {
   "slug": "budclaw",
@@ -387,7 +411,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
    "Nimbus Fields",
    "Berylline Causeway",
    "Beast Fang Ridge"
-  ]
+  ],
+  "image": "/aniimo/budclaw.webp"
  },
  {
   "slug": "shrubclaw",
@@ -403,7 +428,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Berylline Causeway"
-  ]
+  ],
+  "image": "/aniimo/shrubclaw.webp"
  },
  {
   "slug": "geoclaw",
@@ -416,7 +442,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "break"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/geoclaw.webp"
  },
  {
   "slug": "sparki",
@@ -433,7 +460,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
    "Nimbus Fields",
    "Beast Fang Ridge",
    "Blitzwood"
-  ]
+  ],
+  "image": "/aniimo/sparki.webp"
  },
  {
   "slug": "flamerion",
@@ -448,7 +476,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Beast Fang Ridge"
-  ]
+  ],
+  "image": "/aniimo/flamerion.webp"
  },
  {
   "slug": "flutternym",
@@ -466,7 +495,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
    "Nimbus Fields",
    "Mistwoods",
    "Blitzwood"
-  ]
+  ],
+  "image": "/aniimo/flutternym.webp"
  },
  {
   "slug": "gracewing",
@@ -479,7 +509,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "heal"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/gracewing.webp"
  },
  {
   "slug": "somniwing",
@@ -493,7 +524,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "energy"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/somniwing.webp"
  },
  {
   "slug": "eko",
@@ -508,7 +540,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Forest of Falling Stars"
-  ]
+  ],
+  "image": "/aniimo/eko.webp"
  },
  {
   "slug": "eklue",
@@ -523,7 +556,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Forest of Falling Stars"
-  ]
+  ],
+  "image": "/aniimo/eklue.webp"
  },
  {
   "slug": "budsquire",
@@ -539,7 +573,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "habitats": [
    "Sea of Flowers",
    "Rosetower Woods"
-  ]
+  ],
+  "image": "/aniimo/budsquire.webp"
  },
  {
   "slug": "thornblade",
@@ -554,7 +589,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Sea of Flowers"
-  ]
+  ],
+  "image": "/aniimo/thornblade.webp"
  },
  {
   "slug": "melloblum",
@@ -569,7 +605,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Rosetower Woods"
-  ]
+  ],
+  "image": "/aniimo/melloblum.webp"
  },
  {
   "slug": "pomegg",
@@ -584,7 +621,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Rosetower Woods"
-  ]
+  ],
+  "image": "/aniimo/pomegg.webp"
  },
  {
   "slug": "dazmand",
@@ -597,7 +635,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "sup"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/dazmand.webp"
  },
  {
   "slug": "pomawk",
@@ -612,7 +651,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Rosetower Woods"
-  ]
+  ],
+  "image": "/aniimo/pomawk.webp"
  },
  {
   "slug": "dewy",
@@ -628,7 +668,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "habitats": [
    "Sea of Flowers",
    "Rosetower Woods"
-  ]
+  ],
+  "image": "/aniimo/dewy.webp"
  },
  {
   "slug": "fragrancier",
@@ -643,7 +684,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Sea of Flowers"
-  ]
+  ],
+  "image": "/aniimo/fragrancier.webp"
  },
  {
   "slug": "wisptis",
@@ -658,7 +700,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Berylline Causeway"
-  ]
+  ],
+  "image": "/aniimo/wisptis.webp"
  },
  {
   "slug": "ignitis",
@@ -673,7 +716,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Berylline Causeway"
-  ]
+  ],
+  "image": "/aniimo/ignitis.webp"
  },
  {
   "slug": "fulmintis",
@@ -686,7 +730,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "dps"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/fulmintis.webp"
  },
  {
   "slug": "bonesky",
@@ -702,7 +747,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "habitats": [
    "Beast Fang Ridge",
    "Driftwise Meadow"
-  ]
+  ],
+  "image": "/aniimo/bonesky.webp"
  },
  {
   "slug": "fenrier",
@@ -718,7 +764,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "habitats": [
    "Beast Fang Ridge",
    "Driftwise Meadow"
-  ]
+  ],
+  "image": "/aniimo/fenrier.webp"
  },
  {
   "slug": "glynsera",
@@ -733,7 +780,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Beast Fang Ridge"
-  ]
+  ],
+  "image": "/aniimo/glynsera.webp"
  },
  {
   "slug": "bolty",
@@ -748,7 +796,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Blitzwood"
-  ]
+  ],
+  "image": "/aniimo/bolty.webp"
  },
  {
   "slug": "blazen",
@@ -763,7 +812,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Blitzwood"
-  ]
+  ],
+  "image": "/aniimo/blazen.webp"
  },
  {
   "slug": "susuta",
@@ -778,7 +828,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Echoback Landing"
-  ]
+  ],
+  "image": "/aniimo/susuta.webp"
  },
  {
   "slug": "popota",
@@ -793,7 +844,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Echoback Landing"
-  ]
+  ],
+  "image": "/aniimo/popota.webp"
  },
  {
   "slug": "piopiota",
@@ -806,7 +858,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "sup"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/piopiota.webp"
  },
  {
   "slug": "panpanta",
@@ -821,7 +874,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Echoback Landing"
-  ]
+  ],
+  "image": "/aniimo/panpanta.webp"
  },
  {
   "slug": "shelly",
@@ -837,7 +891,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "habitats": [
    "Crescent Bay",
    "Echoback Landing"
-  ]
+  ],
+  "image": "/aniimo/shelly.webp"
  },
  {
   "slug": "sheldon",
@@ -852,7 +907,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Echoback Landing"
-  ]
+  ],
+  "image": "/aniimo/sheldon.webp"
  },
  {
   "slug": "sherro",
@@ -865,7 +921,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "dps"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/sherro.webp"
  },
  {
   "slug": "baleetle",
@@ -880,7 +937,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Berylline Causeway"
-  ]
+  ],
+  "image": "/aniimo/baleetle.webp"
  },
  {
   "slug": "waleetle",
@@ -895,7 +953,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Berylline Causeway"
-  ]
+  ],
+  "image": "/aniimo/waleetle.webp"
  },
  {
   "slug": "bouldus",
@@ -910,7 +969,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Berylline Causeway"
-  ]
+  ],
+  "image": "/aniimo/bouldus.webp"
  },
  {
   "slug": "fentuft",
@@ -925,7 +985,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Driftwise Meadow"
-  ]
+  ],
+  "image": "/aniimo/fentuft.webp"
  },
  {
   "slug": "fenmane",
@@ -940,7 +1001,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Driftwise Meadow"
-  ]
+  ],
+  "image": "/aniimo/fenmane.webp"
  },
  {
   "slug": "helmut",
@@ -955,7 +1017,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Russet Highlands"
-  ]
+  ],
+  "image": "/aniimo/helmut.webp"
  },
  {
   "slug": "pawney",
@@ -968,7 +1031,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "dps"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/pawney.webp"
  },
  {
   "slug": "rookey",
@@ -983,7 +1047,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Russet Highlands"
-  ]
+  ],
+  "image": "/aniimo/rookey.webp"
  },
  {
   "slug": "jawling",
@@ -998,7 +1063,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Russet Highlands"
-  ]
+  ],
+  "image": "/aniimo/jawling.webp"
  },
  {
   "slug": "helmwhelp",
@@ -1013,7 +1079,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Russet Highlands"
-  ]
+  ],
+  "image": "/aniimo/helmwhelp.webp"
  },
  {
   "slug": "helgon",
@@ -1028,7 +1095,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Russet Highlands"
-  ]
+  ],
+  "image": "/aniimo/helgon.webp"
  },
  {
   "slug": "infergon",
@@ -1041,7 +1109,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "dps"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/infergon.webp"
  },
  {
   "slug": "cubbo",
@@ -1056,7 +1125,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Rosetower Woods"
-  ]
+  ],
+  "image": "/aniimo/cubbo.webp"
  },
  {
   "slug": "grizbo",
@@ -1071,7 +1141,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Rosetower Woods"
-  ]
+  ],
+  "image": "/aniimo/grizbo.webp"
  },
  {
   "slug": "pebbling",
@@ -1086,7 +1157,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Zephyrus Landbridge"
-  ]
+  ],
+  "image": "/aniimo/pebbling.webp"
  },
  {
   "slug": "lavazar",
@@ -1102,7 +1174,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Zephyrus Landbridge"
-  ]
+  ],
+  "image": "/aniimo/lavazar.webp"
  },
  {
   "slug": "magmarex",
@@ -1118,7 +1191,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Zephyrus Landbridge"
-  ]
+  ],
+  "image": "/aniimo/magmarex.webp"
  },
  {
   "slug": "geodeback",
@@ -1131,7 +1205,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "break"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/geodeback.webp"
  },
  {
   "slug": "minespine",
@@ -1144,7 +1219,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "break"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/minespine.webp"
  },
  {
   "slug": "cozite",
@@ -1159,7 +1235,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Zephyrus Landbridge"
-  ]
+  ],
+  "image": "/aniimo/cozite.webp"
  },
  {
   "slug": "bailite",
@@ -1174,7 +1251,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Zephyrus Landbridge"
-  ]
+  ],
+  "image": "/aniimo/bailite.webp"
  },
  {
   "slug": "bulbly",
@@ -1189,7 +1267,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Tideblossom Coast"
-  ]
+  ],
+  "image": "/aniimo/bulbly.webp"
  },
  {
   "slug": "veilfloat",
@@ -1204,7 +1283,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Tideblossom Coast"
-  ]
+  ],
+  "image": "/aniimo/veilfloat.webp"
  },
  {
   "slug": "luminelle",
@@ -1219,7 +1299,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Tideblossom Coast"
-  ]
+  ],
+  "image": "/aniimo/luminelle.webp"
  },
  {
   "slug": "fahloo",
@@ -1234,7 +1315,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Tideblossom Coast"
-  ]
+  ],
+  "image": "/aniimo/fahloo.webp"
  },
  {
   "slug": "erlath",
@@ -1249,7 +1331,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Tideblossom Coast"
-  ]
+  ],
+  "image": "/aniimo/erlath.webp"
  },
  {
   "slug": "besauce",
@@ -1262,7 +1345,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "energy"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/besauce.webp"
  },
  {
   "slug": "reefish",
@@ -1278,7 +1362,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Crescent Bay"
-  ]
+  ],
+  "image": "/aniimo/reefish.webp"
  },
  {
   "slug": "coraliz",
@@ -1294,7 +1379,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Crescent Bay"
-  ]
+  ],
+  "image": "/aniimo/coraliz.webp"
  },
  {
   "slug": "cheekie",
@@ -1309,7 +1395,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Crescent Bay"
-  ]
+  ],
+  "image": "/aniimo/cheekie.webp"
  },
  {
   "slug": "wavwal",
@@ -1324,7 +1411,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Crescent Bay"
-  ]
+  ],
+  "image": "/aniimo/wavwal.webp"
  },
  {
   "slug": "bubbeep",
@@ -1340,7 +1428,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Crescent Bay"
-  ]
+  ],
+  "image": "/aniimo/bubbeep.webp"
  },
  {
   "slug": "glameep",
@@ -1354,7 +1443,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "heal"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/glameep.webp"
  },
  {
   "slug": "popapus",
@@ -1369,7 +1459,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Crescent Bay"
-  ]
+  ],
+  "image": "/aniimo/popapus.webp"
  },
  {
   "slug": "gachapus",
@@ -1384,7 +1475,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   ],
   "habitats": [
    "Crescent Bay"
-  ]
+  ],
+  "image": "/aniimo/gachapus.webp"
  },
  {
   "slug": "malangel",
@@ -1397,7 +1489,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "dps"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/malangel.webp"
  },
  {
   "slug": "malevsera",
@@ -1410,7 +1503,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "dps"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/malevsera.webp"
  },
  {
   "slug": "fennelun",
@@ -1423,7 +1517,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "dps"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/fennelun.webp"
  },
  {
   "slug": "helion",
@@ -1436,7 +1531,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "roles": [
    "dps"
   ],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/helion.webp"
  },
  {
   "slug": "hexxin",
@@ -1445,7 +1541,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "stage": 2,
   "elements": [],
   "roles": [],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/hexxin.webp"
  },
  {
   "slug": "squarrel",
@@ -1454,7 +1551,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "stage": 1,
   "elements": [],
   "roles": [],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/squarrel.webp"
  },
  {
   "slug": "squashel",
@@ -1463,7 +1561,8 @@ export const ANIIMO_CREATURES: AniimoCreature[] = [
   "stage": 3,
   "elements": [],
   "roles": [],
-  "habitats": []
+  "habitats": [],
+  "image": "/aniimo/squashel.webp"
  }
 ];
 

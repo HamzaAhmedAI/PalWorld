@@ -3,6 +3,7 @@ import Link from "next/link";
 import { DIGIMON_CREATURES } from "@/data/digimon";
 import { digimonPack } from "@/lib/engine/packs/digimon";
 import { DigimonPlanner } from "@/components/DigimonPlanner";
+import { SafeImage } from "@/components/SafeImage";
 import { getDigimonSlug, STAGE_ORDER } from "@/lib/digimonSlug";
 
 export const revalidate = 86400;
@@ -118,11 +119,20 @@ export default function DigimonHub() {
                     <Link
                       key={c.name}
                       href={`/digimon/${getDigimonSlug(c)}`}
-                      className="rounded-xl border border-slate-200 px-4 py-3 text-sm font-bold text-slate-800 transition-colors hover:border-indigo-500/50 hover:text-indigo-600 dark:border-white/10 dark:text-slate-200 dark:hover:text-indigo-400"
+                      className="flex items-center gap-3 rounded-xl border border-slate-200 px-3 py-2 text-sm font-bold text-slate-800 transition-colors hover:border-indigo-500/50 hover:text-indigo-600 dark:border-white/10 dark:text-slate-200 dark:hover:text-indigo-400"
                     >
-                      {c.name}
-                      <span className="ml-2 text-xs font-semibold text-slate-400">
-                        #{c.no}
+                      <SafeImage
+                        src={c.image}
+                        alt={c.name}
+                        width={40}
+                        height={40}
+                        className="h-10 w-10 shrink-0 rounded-lg object-contain"
+                      />
+                      <span>
+                        {c.name}
+                        <span className="ml-2 text-xs font-semibold text-slate-400">
+                          #{c.no}
+                        </span>
                       </span>
                       {c.dlc && (
                         <span className="ml-2 rounded-full bg-fuchsia-100 px-2 py-0.5 text-[10px] font-bold text-fuchsia-800 dark:bg-fuchsia-500/15 dark:text-fuchsia-300">

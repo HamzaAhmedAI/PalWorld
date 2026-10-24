@@ -75,6 +75,9 @@ function main() {
     type: type[m.t],
     personality: pers[m.p],
     dlc: !!m.dlc,
+    // Art: jsuk's image filename (e.g. "21.webp") is fetched by
+    // scripts/fetch-digimon-images.mjs into public/digimon/<no>.webp.
+    image: `/digimon/${m.no}.webp`,
   }));
   const nameAt = (i) => mon[i].eE;
 
@@ -215,6 +218,7 @@ function main() {
   lines.push("  type: string;");
   lines.push("  personality: string;");
   lines.push("  dlc: boolean;");
+  lines.push("  image: string;");
   lines.push("}");
   lines.push("");
   lines.push("export interface DigimonEdge {");

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ANIIMO_EDGES } from "@/data/aniimo";
+import { SafeImage } from "@/components/SafeImage";
 import { aniimoPack } from "@/lib/engine/packs/aniimo";
 import { findPlans, producersOf } from "@/lib/engine/graph";
 import {
@@ -102,12 +103,22 @@ export default async function AniimoCreaturePage({
 
         <header className="mb-8">
           <div className="flex items-center gap-4">
-            <div
-              aria-hidden
-              className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-indigo-600/10 text-2xl font-black text-indigo-600 dark:text-indigo-400"
-            >
-              {creature.name.slice(0, 1)}
-            </div>
+            {creature.image ? (
+              <SafeImage
+                src={creature.image}
+                alt={creature.name}
+                width={96}
+                height={96}
+                className="h-20 w-20 shrink-0 rounded-2xl object-contain"
+              />
+            ) : (
+              <div
+                aria-hidden
+                className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-indigo-600/10 text-2xl font-black text-indigo-600 dark:text-indigo-400"
+              >
+                {creature.name.slice(0, 1)}
+              </div>
+            )}
             <div>
               <h1 className="text-4xl font-black tracking-tight text-slate-900 dark:text-white">
                 {creature.name}

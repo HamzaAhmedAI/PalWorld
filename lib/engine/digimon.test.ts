@@ -21,6 +21,12 @@ describe("digimon pack — data integrity", () => {
       expect(names.has(e.to)).toBe(true);
     }
   });
+
+  it("every creature's art path is its Field Guide number file", () => {
+    for (const c of DIGIMON_CREATURES) {
+      expect(c.image).toBe(`/digimon/${c.no}.webp`);
+    }
+  });
 });
 
 describe("digimon pack — planner behaviour", () => {

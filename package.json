@@ -14,7 +14,9 @@
     "fetch-pals": "node scripts/fetch-1-0-data.mjs",
     "build-pals": "node scripts/build-pals.mjs",
     "build-aniimo": "node scripts/build-aniimo.mjs",
-    "build-digimon": "node scripts/build-digimon.mjs"
+    "build-digimon": "node scripts/build-digimon.mjs",
+    "fetch-aniimo-images": "node scripts/fetch-aniimo-images.mjs",
+    "fetch-digimon-images": "node scripts/fetch-digimon-images.mjs"
   },
   "dependencies": {
     "@google/genai": "^1.17.0",

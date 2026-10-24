@@ -12,6 +12,7 @@ export interface DigimonCreature {
   type: string;
   personality: string;
   dlc: boolean;
+  image: string;
 }
 
 export interface DigimonEdge {

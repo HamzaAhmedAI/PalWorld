@@ -19,6 +19,16 @@ describe("aniimo pack — data integrity", () => {
     }
   });
 
+  it("every creature has a local art path (or null, never a remote URL)", () => {
+    for (const c of ANIIMO_CREATURES) {
+      if (c.image !== null) {
+        expect(c.image.startsWith("/aniimo/")).toBe(true);
+        expect(c.image.endsWith(".webp")).toBe(true);
+      }
+    }
+    expect(ANIIMO_CREATURES.filter((c) => c.image).length).toBe(97);
+  });
+
   it("only the six documented forms have unverified conditions", () => {
     const unverified = ANIIMO_EDGES.filter((e) => !e.conditionsVerified)
       .map((e) => e.to)

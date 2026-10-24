@@ -1,0 +1,390 @@
+[
+ {
+  "slug": "emberpup",
+  "url": "https://cdn.beskor.net/aniimo/anim/1005100.webp"
+ },
+ {
+  "slug": "flameruff",
+  "url": "https://cdn.beskor.net/aniimo/anim/1005200.webp"
+ },
+ {
+  "slug": "scorchhowl",
+  "url": "https://cdn.beskor.net/aniimo/anim/1005300.webp"
+ },
+ {
+  "slug": "inferlupa",
+  "url": "https://cdn.beskor.net/aniimo/anim/1005500.webp"
+ },
+ {
+  "slug": "celestis",
+  "url": "https://cdn.beskor.net/aniimo/anim/1001100.webp"
+ },
+ {
+  "slug": "stellarys",
+  "url": "https://cdn.beskor.net/aniimo/anim/1001200.webp"
+ },
+ {
+  "slug": "chirpi",
+  "url": "https://cdn.beskor.net/aniimo/anim/1018100.webp"
+ },
+ {
+  "slug": "tromber",
+  "url": "https://cdn.beskor.net/aniimo/anim/1018400.webp"
+ },
+ {
+  "slug": "cornet",
+  "url": "https://cdn.beskor.net/aniimo/anim/1018500.webp"
+ },
+ {
+  "slug": "tubster",
+  "url": "https://cdn.beskor.net/aniimo/anim/1018700.webp"
+ },
+ {
+  "slug": "iris",
+  "url": "https://cdn.beskor.net/aniimo/anim/1021100.webp"
+ },
+ {
+  "slug": "irisal",
+  "url": "https://cdn.beskor.net/aniimo/anim/1021200.webp"
+ },
+ {
+  "slug": "skippy",
+  "url": "https://cdn.beskor.net/aniimo/anim/1004100.webp"
+ },
+ {
+  "slug": "pranky",
+  "url": "https://cdn.beskor.net/aniimo/anim/1004200.webp"
+ },
+ {
+  "slug": "glacy",
+  "url": "https://cdn.beskor.net/aniimo/anim/1004300.webp"
+ },
+ {
+  "slug": "leafy",
+  "url": "https://cdn.beskor.net/aniimo/anim/1004500.webp"
+ },
+ {
+  "slug": "nimbi",
+  "url": "https://cdn.beskor.net/aniimo/anim/1026100.webp"
+ },
+ {
+  "slug": "turbo",
+  "url": "https://cdn.beskor.net/aniimo/anim/1026200.webp"
+ },
+ {
+  "slug": "dreaple",
+  "url": "https://cdn.beskor.net/aniimo/anim/1026300.webp"
+ },
+ {
+  "slug": "hummin",
+  "url": "https://cdn.beskor.net/aniimo/anim/1020100.webp"
+ },
+ {
+  "slug": "witchin",
+  "url": "https://cdn.beskor.net/aniimo/anim/1020300.webp"
+ },
+ {
+  "slug": "tuckin",
+  "url": "https://cdn.beskor.net/aniimo/anim/1020700.webp"
+ },
+ {
+  "slug": "budclaw",
+  "url": "https://cdn.beskor.net/aniimo/anim/1016100.webp"
+ },
+ {
+  "slug": "shrubclaw",
+  "url": "https://cdn.beskor.net/aniimo/anim/1016200.webp"
+ },
+ {
+  "slug": "geoclaw",
+  "url": "https://cdn.beskor.net/aniimo/anim/1016300.webp"
+ },
+ {
+  "slug": "sparki",
+  "url": "https://cdn.beskor.net/aniimo/anim/1033100.webp"
+ },
+ {
+  "slug": "flamerion",
+  "url": "https://cdn.beskor.net/aniimo/anim/1033300.webp"
+ },
+ {
+  "slug": "flutternym",
+  "url": "https://cdn.beskor.net/aniimo/anim/1023100.webp"
+ },
+ {
+  "slug": "gracewing",
+  "url": "https://cdn.beskor.net/aniimo/anim/1023200.webp"
+ },
+ {
+  "slug": "somniwing",
+  "url": "https://cdn.beskor.net/aniimo/anim/1023300.webp"
+ },
+ {
+  "slug": "eko",
+  "url": "https://cdn.beskor.net/aniimo/anim/1044100.webp"
+ },
+ {
+  "slug": "eklue",
+  "url": "https://cdn.beskor.net/aniimo/anim/1044300.webp"
+ },
+ {
+  "slug": "budsquire",
+  "url": "https://cdn.beskor.net/aniimo/anim/1032100.webp"
+ },
+ {
+  "slug": "thornblade",
+  "url": "https://cdn.beskor.net/aniimo/anim/1032300.webp"
+ },
+ {
+  "slug": "melloblum",
+  "url": "https://cdn.beskor.net/aniimo/anim/1032400.webp"
+ },
+ {
+  "slug": "pomegg",
+  "url": "https://cdn.beskor.net/aniimo/anim/1047100.webp"
+ },
+ {
+  "slug": "dazmand",
+  "url": "https://cdn.beskor.net/aniimo/anim/1047400.webp"
+ },
+ {
+  "slug": "pomawk",
+  "url": "https://cdn.beskor.net/aniimo/anim/1047500.webp"
+ },
+ {
+  "slug": "dewy",
+  "url": "https://cdn.beskor.net/aniimo/anim/1035100.webp"
+ },
+ {
+  "slug": "fragrancier",
+  "url": "https://cdn.beskor.net/aniimo/anim/1035200.webp"
+ },
+ {
+  "slug": "wisptis",
+  "url": "https://cdn.beskor.net/aniimo/anim/1003100.webp"
+ },
+ {
+  "slug": "ignitis",
+  "url": "https://cdn.beskor.net/aniimo/anim/1003200.webp"
+ },
+ {
+  "slug": "fulmintis",
+  "url": "https://cdn.beskor.net/aniimo/anim/1003300.webp"
+ },
+ {
+  "slug": "bonesky",
+  "url": "https://cdn.beskor.net/aniimo/anim/1013100.webp"
+ },
+ {
+  "slug": "fenrier",
+  "url": "https://cdn.beskor.net/aniimo/anim/1013200.webp"
+ },
+ {
+  "slug": "glynsera",
+  "url": "https://cdn.beskor.net/aniimo/anim/1013300.webp"
+ },
+ {
+  "slug": "bolty",
+  "url": "https://cdn.beskor.net/aniimo/anim/1022100.webp"
+ },
+ {
+  "slug": "blazen",
+  "url": "https://cdn.beskor.net/aniimo/anim/1022200.webp"
+ },
+ {
+  "slug": "susuta",
+  "url": "https://cdn.beskor.net/aniimo/anim/1017100.webp"
+ },
+ {
+  "slug": "popota",
+  "url": "https://cdn.beskor.net/aniimo/anim/1017200.webp"
+ },
+ {
+  "slug": "piopiota",
+  "url": "https://cdn.beskor.net/aniimo/anim/1017300.webp"
+ },
+ {
+  "slug": "panpanta",
+  "url": "https://cdn.beskor.net/aniimo/anim/1017400.webp"
+ },
+ {
+  "slug": "shelly",
+  "url": "https://cdn.beskor.net/aniimo/anim/1019100.webp"
+ },
+ {
+  "slug": "sheldon",
+  "url": "https://cdn.beskor.net/aniimo/anim/1019200.webp"
+ },
+ {
+  "slug": "sherro",
+  "url": "https://cdn.beskor.net/aniimo/anim/1019400.webp"
+ },
+ {
+  "slug": "baleetle",
+  "url": "https://cdn.beskor.net/aniimo/anim/1045100.webp"
+ },
+ {
+  "slug": "waleetle",
+  "url": "https://cdn.beskor.net/aniimo/anim/1045300.webp"
+ },
+ {
+  "slug": "bouldus",
+  "url": "https://cdn.beskor.net/aniimo/anim/1045400.webp"
+ },
+ {
+  "slug": "fentuft",
+  "url": "https://cdn.beskor.net/aniimo/anim/1029100.webp"
+ },
+ {
+  "slug": "fenmane",
+  "url": "https://cdn.beskor.net/aniimo/anim/1029300.webp"
+ },
+ {
+  "slug": "helmut",
+  "url": "https://cdn.beskor.net/aniimo/anim/1002100.webp"
+ },
+ {
+  "slug": "pawney",
+  "url": "https://cdn.beskor.net/aniimo/anim/1002600.webp"
+ },
+ {
+  "slug": "rookey",
+  "url": "https://cdn.beskor.net/aniimo/anim/1002700.webp"
+ },
+ {
+  "slug": "jawling",
+  "url": "https://cdn.beskor.net/aniimo/anim/1002400.webp"
+ },
+ {
+  "slug": "helmwhelp",
+  "url": "https://cdn.beskor.net/aniimo/anim/1002200.webp"
+ },
+ {
+  "slug": "helgon",
+  "url": "https://cdn.beskor.net/aniimo/anim/1002300.webp"
+ },
+ {
+  "slug": "infergon",
+  "url": "https://cdn.beskor.net/aniimo/anim/1002500.webp"
+ },
+ {
+  "slug": "cubbo",
+  "url": "https://cdn.beskor.net/aniimo/anim/1050100.webp"
+ },
+ {
+  "slug": "grizbo",
+  "url": "https://cdn.beskor.net/aniimo/anim/1050300.webp"
+ },
+ {
+  "slug": "pebbling",
+  "url": "https://cdn.beskor.net/aniimo/anim/1028100.webp"
+ },
+ {
+  "slug": "lavazar",
+  "url": "https://cdn.beskor.net/aniimo/anim/1028200.webp"
+ },
+ {
+  "slug": "magmarex",
+  "url": "https://cdn.beskor.net/aniimo/anim/1028300.webp"
+ },
+ {
+  "slug": "geodeback",
+  "url": "https://cdn.beskor.net/aniimo/anim/1028400.webp"
+ },
+ {
+  "slug": "minespine",
+  "url": "https://cdn.beskor.net/aniimo/anim/1028500.webp"
+ },
+ {
+  "slug": "cozite",
+  "url": "https://cdn.beskor.net/aniimo/anim/1043100.webp"
+ },
+ {
+  "slug": "bailite",
+  "url": "https://cdn.beskor.net/aniimo/anim/1043300.webp"
+ },
+ {
+  "slug": "bulbly",
+  "url": "https://cdn.beskor.net/aniimo/anim/1014100.webp"
+ },
+ {
+  "slug": "veilfloat",
+  "url": "https://cdn.beskor.net/aniimo/anim/1014200.webp"
+ },
+ {
+  "slug": "luminelle",
+  "url": "https://cdn.beskor.net/aniimo/anim/1014300.webp"
+ },
+ {
+  "slug": "fahloo",
+  "url": "https://cdn.beskor.net/aniimo/anim/1048100.webp"
+ },
+ {
+  "slug": "erlath",
+  "url": "https://cdn.beskor.net/aniimo/anim/1048300.webp"
+ },
+ {
+  "slug": "besauce",
+  "url": "https://cdn.beskor.net/aniimo/anim/1012200.webp"
+ },
+ {
+  "slug": "reefish",
+  "url": "https://aniidex.com/images/aniimo/UI_Img_ResearchBook_Enter_10381.webp"
+ },
+ {
+  "slug": "coraliz",
+  "url": "https://aniidex.com/images/aniimo/UI_Img_ResearchBook_Enter_10383.webp"
+ },
+ {
+  "slug": "cheekie",
+  "url": "https://aniidex.com/images/aniimo/UI_PetHead_10461.webp"
+ },
+ {
+  "slug": "wavwal",
+  "url": "https://aniidex.com/images/aniimo/UI_PetHead_10463.webp"
+ },
+ {
+  "slug": "bubbeep",
+  "url": "https://aniidex.com/images/aniimo/UI_Img_ResearchBook_Enter_10581.webp"
+ },
+ {
+  "slug": "glameep",
+  "url": "https://aniidex.com/images/aniimo/UI_Img_ResearchBook_Enter_10583.webp"
+ },
+ {
+  "slug": "popapus",
+  "url": "https://aniidex.com/images/aniimo/UI_Img_ResearchBook_Enter_10621.webp"
+ },
+ {
+  "slug": "gachapus",
+  "url": "https://cdn.beskor.net/aniimo/anim/1062300.webp"
+ },
+ {
+  "slug": "malangel",
+  "url": "https://aniidex.com/images/aniimo/UI_PetHead_10421.webp"
+ },
+ {
+  "slug": "malevsera",
+  "url": "https://aniidex.com/images/aniimo/UI_PetHead_10423.webp"
+ },
+ {
+  "slug": "fennelun",
+  "url": "https://cdn.beskor.net/aniimo/anim/1037300.webp"
+ },
+ {
+  "slug": "helion",
+  "url": "https://cdn.beskor.net/aniimo/anim/1036100.webp"
+ },
+ {
+  "slug": "hexxin",
+  "url": "https://cdn.beskor.net/aniimo/anim/1020300.webp"
+ },
+ {
+  "slug": "squarrel",
+  "url": "https://cdn.beskor.net/aniimo/anim/1051100.webp"
+ },
+ {
+  "slug": "squashel",
+  "url": "https://cdn.beskor.net/aniimo/anim/1051200.webp"
+ }
+]

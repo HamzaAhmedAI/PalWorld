@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ANIIMO_CREATURES } from "@/data/aniimo";
 import { aniimoPack } from "@/lib/engine/packs/aniimo";
 import { AniimoPlanner } from "@/components/AniimoPlanner";
+import { SafeImage } from "@/components/SafeImage";
 import { getAniimoSlug, stageName } from "@/lib/aniimoSlug";
 
 export const revalidate = 86400;
@@ -122,14 +123,25 @@ export default function AniimoHub() {
                       <Link
                         key={c.name}
                         href={`/aniimo/${getAniimoSlug(c)}`}
-                        className="rounded-xl border border-slate-200 px-4 py-3 text-sm font-bold text-slate-800 transition-colors hover:border-indigo-500/50 hover:text-indigo-600 dark:border-white/10 dark:text-slate-200 dark:hover:text-indigo-400"
+                        className="flex items-center gap-3 rounded-xl border border-slate-200 px-3 py-2 text-sm font-bold text-slate-800 transition-colors hover:border-indigo-500/50 hover:text-indigo-600 dark:border-white/10 dark:text-slate-200 dark:hover:text-indigo-400"
                       >
-                        {c.name}
-                        {c.dex && (
-                          <span className="ml-2 text-xs font-semibold text-slate-400">
-                            #{c.dex}
-                          </span>
+                        {c.image && (
+                          <SafeImage
+                            src={c.image}
+                            alt={c.name}
+                            width={40}
+                            height={40}
+                            className="h-10 w-10 shrink-0 rounded-lg object-contain"
+                          />
                         )}
+                        <span>
+                          {c.name}
+                          {c.dex && (
+                            <span className="ml-2 text-xs font-semibold text-slate-400">
+                              #{c.dex}
+                            </span>
+                          )}
+                        </span>
                       </Link>
                     ))}
                 </div>

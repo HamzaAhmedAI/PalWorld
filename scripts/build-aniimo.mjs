@@ -36,9 +36,16 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
 const wikiFile = resolve(root, "data/source/aniimo/wiki-snapshot.json");
 const condFile = resolve(root, "data/source/aniimo/evolutions-conditions.json");
+const formsFile = resolve(root, "data/source/aniimo/species-forms.json");
 const outFile = resolve(root, "data/aniimo.ts");
+const imageManifestFile = resolve(root, "data/aniimo-images.json");
 
 const normName = (n) => n.replace(/\.$/, "").trim();
+const slugify = (n) =>
+  n
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
 
 // Extra conditions from the datamined cross-check (aniimo.gg / aniidex.com).
 const EXTRA_CONDITIONS = {
@@ -100,19 +107,70 @@ function main() {
     condByChild.set(child, [...(condByChild.get(child) ?? []), ...extra]);
   }
 
+  // --- full-body art mapping ----------------------------------------------------
+  // aniimo.gg's datamined full-body art lives at
+  // cdn.beskor.net/aniimo/anim/<headId>00.webp, where headId is the
+  // UI_PetHead id from the planner (base-form) records. Verified for
+  // Emberpup (10051 -> 1005100) and Flameruff (10052 -> 1005200).
+  const forms = JSON.parse(readFileSync(formsFile, "utf8"));
+  const headIdBySpecies = new Map();
+  for (const rec of forms.aniimo ?? []) {
+    if (rec.form !== "Base") continue;
+    const m = /UI_PetHead_(\d+)/.exec(rec.image ?? "");
+    if (m && !headIdBySpecies.has(rec.species)) {
+      headIdBySpecies.set(normName(rec.species), m[1]);
+    }
+  }
+
+  // Species absent from the planner (unreleased/secret entries): art
+  // fallbacks found 2026-10-24. Beskor anim files where they exist;
+  // otherwise aniidex's best available art (research-book entry image,
+  // or head icon when that is all that exists).
+  const ART_FALLBACKS = {
+    Witchin: "https://cdn.beskor.net/aniimo/anim/1020300.webp",
+    Gachapus: "https://cdn.beskor.net/aniimo/anim/1062300.webp",
+    Fennelun: "https://cdn.beskor.net/aniimo/anim/1037300.webp",
+    Reefish: "https://aniidex.com/images/aniimo/UI_Img_ResearchBook_Enter_10381.webp",
+    Coraliz: "https://aniidex.com/images/aniimo/UI_Img_ResearchBook_Enter_10383.webp",
+    Bubbeep: "https://aniidex.com/images/aniimo/UI_Img_ResearchBook_Enter_10581.webp",
+    Glameep: "https://aniidex.com/images/aniimo/UI_Img_ResearchBook_Enter_10583.webp",
+    Popapus: "https://aniidex.com/images/aniimo/UI_Img_ResearchBook_Enter_10621.webp",
+    Cheekie: "https://aniidex.com/images/aniimo/UI_PetHead_10461.webp",
+    Wavwal: "https://aniidex.com/images/aniimo/UI_PetHead_10463.webp",
+    Malangel: "https://aniidex.com/images/aniimo/UI_PetHead_10421.webp",
+    Malevsera: "https://aniidex.com/images/aniimo/UI_PetHead_10423.webp",
+  };
+  const fallbackUrl = (name) => ART_FALLBACKS[name] ?? null;
+
   // --- creatures --------------------------------------------------------------
-  const creatures = wiki.entries.map((e) => ({
-    slug: e.slug,
-    name: normName(e.name),
-    dex: e.entryId ?? null,
-    stage: e.stage ?? null,
-    elements: e.elements ?? [],
-    roles: e.roles ?? [],
-    habitats: e.habitats ?? [],
-  }));
+  const creatures = wiki.entries.map((e) => {
+    const name = normName(e.name);
+    const headId = headIdBySpecies.get(name);
+    return {
+      slug: e.slug,
+      name,
+      dex: e.entryId ?? null,
+      stage: e.stage ?? null,
+      elements: e.elements ?? [],
+      roles: e.roles ?? [],
+      habitats: e.habitats ?? [],
+      image: headId || fallbackUrl(name)
+        ? `/aniimo/${slugify(name)}.webp`
+        : null,
+    };
+  });
   const known = new Set(creatures.map((c) => c.name));
   for (const c of EXTRA_CREATURES) {
-    if (!known.has(c.name)) creatures.push(c);
+    if (!known.has(c.name)) {
+      const headId = headIdBySpecies.get(c.name);
+      creatures.push({
+        ...c,
+        image:
+          headId || fallbackUrl(c.name)
+            ? `/aniimo/${slugify(c.name)}.webp`
+            : null,
+      });
+    }
   }
 
   // --- edges ------------------------------------------------------------------
@@ -157,6 +215,8 @@ function main() {
   lines.push("  elements: string[];");
   lines.push("  roles: string[];");
   lines.push("  habitats: string[];");
+  lines.push("  /** Local full-body art path, or null when no art source exists. */");
+  lines.push("  image: string | null;");
   lines.push("}");
   lines.push("");
   lines.push("export interface AniimoEdge {");
@@ -178,10 +238,25 @@ function main() {
   );
   writeFileSync(outFile, lines.join("\n") + "\n");
 
+  // Image manifest for scripts/fetch-aniimo-images.mjs.
+  const manifest = creatures
+    .filter((c) => c.image)
+    .map((c) => ({
+      slug: slugify(c.name),
+      url:
+        headIdBySpecies.get(c.name)
+          ? `https://cdn.beskor.net/aniimo/anim/${headIdBySpecies.get(c.name)}00.webp`
+          : fallbackUrl(c.name),
+    }));
+  writeFileSync(imageManifestFile, JSON.stringify(manifest, null, 1) + "\n");
+
   const unverified = edges.filter((e) => !e.conditionsVerified);
+  const withImage = creatures.filter((c) => c.image).length;
+  const noImage = creatures.filter((c) => !c.image).map((c) => c.name);
   console.log(
     `[build-aniimo] wrote ${creatures.length} creatures, ${edges.length} edges ` +
-      `(${unverified.length} with unverified conditions: ${unverified.map((e) => e.to).join(", ")}) -> data/aniimo.ts`,
+      `(${unverified.length} with unverified conditions: ${unverified.map((e) => e.to).join(", ")}), ` +
+      `${withImage} with art, ${noImage.length} without: ${noImage.join(", ")} -> data/aniimo.ts + data/aniimo-images.json`,
   );
 }
 
